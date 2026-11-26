@@ -24,12 +24,16 @@ day, and on Instagram I share **AI, untangled** (in Spanish): how I actually bui
     <source media="(prefers-color-scheme: dark)" srcset="assets/inspo-oscuro.png">
     <img alt="inspo: design research turned into a built page, inside Claude Code" src="assets/inspo-claro.png" width="49%">
   </picture></a>
+  <a href="https://github.com/brunovareliuu/ledge"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ledge-oscuro.png">
+    <img alt="Ledge: a glass quick-actions bar on the edge of your Mac screen, with Claude usage, Spotify, clipboard, files, AirDrop and offline dictation" src="assets/ledge-claro.png" width="49%">
+  </picture></a>
 </p>
 
 ### Now
 
 - Building custom software for businesses at **Vareliuu**: booking systems, admin panels, stores, apps.
-- Open-sourcing the tools I use every day: **[Chatty](https://github.com/brunovareliuu/chatty)** and **[inspo](https://github.com/brunovareliuu/inspo)**.
+- Open-sourcing the tools I use every day: **[Chatty](https://github.com/brunovareliuu/chatty)**, **[inspo](https://github.com/brunovareliuu/inspo)** and **[Ledge](https://github.com/brunovareliuu/ledge)**.
 - Showing how I build with AI, step by step, on **[Instagram](https://www.instagram.com/brunovareliuu)**.
 
 ### Stack
